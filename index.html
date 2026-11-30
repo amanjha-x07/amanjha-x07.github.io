@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aman Jha | AI/ML Engineer</title>
+<meta name="description" content="Aman Jha — AI/ML student, builder and aspiring AI engineer.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#08090d;color:#f4f4f5;
+ font-family:Arial,Helvetica,sans-serif;
+ line-height:1.7;overflow-x:hidden
+}
+a{color:inherit;text-decoration:none}
+.container{width:min(1100px,90%);margin:auto}
+header{
+ border-bottom:1px solid #252630;
+ padding:20px 0
+}
+nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-weight:800;font-size:20px}
+.logo span{color:#e53935}
+.navlinks{display:flex;gap:22px;flex-wrap:wrap}
+.navlinks a{color:#aaa;font-size:13px}
+.navlinks a:hover{color:#e53935}
+.hero{padding:100px 0 80px}
+.eyebrow{color:#e53935;font-size:12px;letter-spacing:3px}
+.hero h1{font-size:clamp(40px,7vw,76px);line-height:1.1;margin:22px 0}
+.hero h1 span{color:#e53935}
+.typing{color:#e53935;font-size:clamp(18px,3vw,26px);min-height:40px}
+.hero p{max-width:650px;color:#aaa;margin-top:20px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{
+ display:inline-block;border:1px solid #34343e;
+ padding:11px 20px;border-radius:6px;font-size:14px;
+ transition:.25s
+}
+.btn:hover{border-color:#e53935;color:#e53935;transform:translateY(-2px)}
+section{padding:70px 0;border-top:1px solid #22232b}
+.section-label{font-size:12px;letter-spacing:2px;color:#888;margin-bottom:12px}
+h2{font-size:clamp(26px,4vw,38px);margin-bottom:24px}
+p{color:#bbb}
+.card{
+ background:#101117;border:1px solid #252630;
+ padding:25px;border-radius:12px
+}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.banner{
+ margin:30px 0;padding:45px 25px;
+ border:1px solid #292a33;border-radius:12px;
+ background:linear-gradient(120deg,#101117,#17121a,#101117);
+ text-align:center
+}
+.banner h2{margin:0}
+.banner p{letter-spacing:3px;font-size:12px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.step{background:#101117;border:1px solid #252630;padding:20px;border-radius:10px}
+.step small{color:#e53935;letter-spacing:2px}
+.step h3{margin:10px 0}
+.stack{display:flex;flex-wrap:wrap;gap:10px}
+.tag{border:1px solid #33343e;background:#111218;padding:9px 14px;border-radius:7px;font-size:13px;color:#ddd}
+.flow{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.flow span{border:1px solid #333;padding:12px 17px;border-radius:8px}
+.flow i{color:#e53935;font-style:normal}
+.project{display:flex;flex-direction:column;gap:14px}
+.project .btn{align-self:flex-start}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.stat{text-align:center}
+.stat h3{color:#e53935;font-size:24px}
+.connect{display:flex;flex-wrap:wrap;gap:14px}
+.connect a{flex:1;min-width:140px;text-align:center}
+.footer{text-align:center;padding:40px 0;color:#777;font-size:12px}
+#beyondAnimation{color:#e53935;font-size:clamp(23px,5vw,38px);font-weight:800;min-height:55px;letter-spacing:2px}
+@media(max-width:700px){
+ .grid{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .stats{grid-template-columns:1fr}
+ .hero{padding:70px 0}
+ nav{align-items:flex-start;flex-direction:column}
+ .navlinks{gap:15px}
+}
+@media(max-width:450px){
+ .steps{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+<a class="logo" href="#">AMAN<span>.</span></a>
+<div class="navlinks">
+<a href="#who">Who I Am</a>
+<a href="#build">What I Build</a>
+<a href="#work">How I Work</a>
+<a href="#beyond">Beyond</a>
+<a href="#projects">Projects</a>
+<a href="#connect">Connect</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main class="container">
+
+<!-- HERO -->
+<div class="hero">
+<div class="eyebrow">WELCOME TO MY DIGITAL SPACE</div>
+<h1>Hey, I'm Aman<br>Jha<span>.</span></h1>
+<div class="typing" id="typing"></div>
+<p>
+Exploring technology, learning to code, and building my path
+towards Artificial Intelligence and Machine Learning.
+</p>
+<div class="btns">
+<a class="btn" href="#projects">Explore Projects ↗</a>
+<a class="btn" href="#connect">Let's Connect ↗</a>
+</div>
+</div>
+
+<!-- 01 WHO I AM -->
+<section id="who">
+<div class="section-label">01 — WHO I AM</div>
+<h2>A student. A builder. A curious mind.</h2>
+<div class="grid">
+<div class="card">
+<p>
+I'm a B.Tech student in Artificial Intelligence and Machine
+Learning, learning programming, computer science and the
+technology behind intelligent systems.
+</p>
+</div>
+<div class="card">
+<p>
+My journey is about understanding things from the basics,
+building projects, learning from mistakes and gradually
+becoming an AI Engineer.
+</p>
+</div>
+</div>
+</section>
+
+<!-- 02 WHAT I BUILD -->
+<section id="build">
+<div class="section-label">02 — WHAT I BUILD</div>
+<h2>Turning ideas into experiments.</h2>
+<div class="grid">
+<div class="card">
+<h3>AI & Machine Learning</h3>
+<p>Exploring intelligent systems and learning how AI works.</p>
+</div>
+<div class="card">
+<h3>Learning Projects</h3>
+<p>Building projects while developing programming skills.</p>
+</div>
+<div class="card">
+<h3>Problem Solving</h3>
+<p>Learning to approach problems logically and step by step.</p>
+</div>
+<div class="card">
+<h3>Experimentation</h3>
+<p>Testing ideas, exploring tools and improving through practice.</p>
+</div>
+</div>
+<div class="banner">
+<p>LEARN • BUILD • EXPERIMENT</p>
+<h2>Technology is my playground.</h2>
+</div>
+</section>
+
+<!-- 03 HOW I WORK -->
+<section id="work">
+<div class="section-label">03 — HOW I WORK</div>
+<h2>My approach to building.</h2>
+<div class="steps">
+<div class="step">
+<small>01</small>
+<h3>Curiosity</h3>
+<p>Ask questions and understand the problem.</p>
+</div>
+<div class="step">
+<small>02</small>
+<h3>Build</h3>
+<p>Turn an idea into something real.</p>
+</div>
+<div class="step">
+<small>03</small>
+<h3>Experiment</h3>
+<p>Test, explore and learn from mistakes.</p>
+</div>
+<div class="step">
+<small>04</small>
+<h3>Improve</h3>
+<p>Refine, learn and keep moving forward.</p>
+</div>
+</div>
+</section>
+
+<!-- 04 BEYOND THE CODE -->
+<section id="beyond">
+<div class="section-label">04 — BEYOND THE CODE</div>
+<div class="card">
+<p>
+When I'm away from the keyboard, you'll probably find me
+listening to music, playing games, exploring new ideas,
+or thinking about the next thing I can build.
+</p>
+<br>
+<p>Programming is more than a skill to me.</p>
+<br>
+<p>
+It's the thing that lets me take something that exists
+only in my head —
+</p>
+<br>
+<p>and make it real.</p>
+<br>
+<div id="beyondAnimation"></div>
+</div>
+</section>
+
+<!-- ENGINEERING STACK -->
+<section id="stack">
+<div class="section-label">⚡ ENGINEERING STACK</div>
+<h2>Tools I'm learning & exploring.</h2>
+<div class="card">
+<h3>Programming</h3>
+<div class="stack" style="margin:15px 0 25px">
+<span class="tag">Python</span>
+<span class="tag">Java</span>
+</div>
+<h3>AI / ML</h3>
+<div class="stack" style="margin:15px 0 25px">
+<span class="tag">Artificial Intelligence</span>
+<span class="tag">Machine Learning</span>
+</div>
+<h3>Development Tools</h3>
+<div class="stack" style="margin:15px 0 25px">
+<span class="tag">Git</span>
+<span class="tag">GitHub</span>
+<span class="tag">VS Code</span>
+</div>
+<h3>Core Learning</h3>
+<div class="stack" style="margin:15px 0">
+<span class="tag">DSA</span>
+<span class="tag">Computer Science</span>
+</div>
+</div>
+</section>
+
+<!-- SYSTEM FLOW -->
+<section>
+<div class="section-label">SYSTEM FLOW</div>
+<h2>How an idea becomes a project.</h2>
+<div class="flow">
+<span>IDEA</span><i>→</i>
+<span>LEARN</span><i>→</i>
+<span>BUILD</span><i>→</i>
+<span>TEST</span><i>→</i>
+<span>IMPROVE</span>
+</div>
+</section>
+
+<!-- CURRENTLY BUILDING -->
+<section>
+<div class="section-label">🚀 CURRENTLY BUILDING</div>
+<h2>Learning. Exploring. Growing.</h2>
+<div class="grid">
+<div class="card">
+<h3>Python & DSA</h3>
+<p>Strengthening programming fundamentals and problem-solving.</p>
+</div>
+<div class="card">
+<h3>AI & Machine Learning</h3>
+<p>Exploring the fundamentals of intelligent systems.</p>
+</div>
+<div class="card">
+<h3>Core Computer Science</h3>
+<p>Building a stronger foundation in CS subjects.</p>
+</div>
+<div class="card">
+<h3>New Projects</h3>
+<p>Turning learning into practical experiments.</p>
+</div>
+</div>
+</section>
+
+<!-- PROJECT ARSENAL -->
+<section id="projects">
+<div class="section-label">⚡ PROJECT ARSENAL</div>
+<h2>Things I've been building.</h2>
+<div class="card project">
+<h3>StudyMate AI</h3>
+<p>
+An AI-powered learning assistant designed to help students
+understand concepts, solve questions, create smart notes
+and practice through quizzes.
+</p>
+<div class="stack">
+<span class="tag">AI</span>
+<span class="tag">Learning</span>
+<span class="tag">Web App</span>
+</div>
+<a class="btn" href="https://github.com/amanjha-x07/studymate-ai-project" target="_blank" rel="noopener noreferrer">View Project ↗</a>
+</div>
+</section>
+
+<!-- GITHUB STATS -->
+<section>
+<div class="section-label">GITHUB STATS</div>
+<h2>My coding activity.</h2>
+<div class="stats">
+<div class="card stat">
+<h3>GitHub</h3>
+<p>Open source & projects</p>
+<a class="btn" href="https://github.com/amanjha-x07" target="_blank" rel="noopener noreferrer">Profile ↗</a>
+</div>
+<div class="card stat">
+<h3>Repositories</h3>
+<p>Projects & experiments</p>
+<a class="btn" href="https://github.com/amanjha-x07?tab=repositories" target="_blank" rel="noopener noreferrer">Explore ↗</a>
+</div>
+<div class="card stat">
+<h3>Learning</h3>
+<p>One step at a time</p>
+<a class="btn" href="https://github.com/amanjha-x07" target="_blank" rel="noopener noreferrer">Follow ↗</a>
+</div>
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section>
+<div class="section-label">🏆 ACHIEVEMENTS UNLOCKED</div>
+<h2>Milestones along the way.</h2>
+<div class="card">
+<p>
+Building projects, learning new technologies and participating
+in hackathons are part of my journey.
+</p>
+<br>
+<a class="btn" href="https://devpost.com/amanj8547" target="_blank" rel="noopener noreferrer">My Devpost ↗</a>
+</div>
+</section>
+
+<!-- CONNECT -->
+<section id="connect">
+<div class="section-label">✦ LET'S CONNECT</div>
+<h2>Find me across the internet.</h2>
+<div class="connect">
+<a class="btn" href="https://github.com/amanjha-x07" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a class="btn" href="https://www.linkedin.com/in/aman-kumar-jha07" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<a class="btn" href="https://x.com/amanjha_x07" target="_blank" rel="noopener noreferrer">X / Twitter ↗</a>
+<a class="btn" href="https://devpost.com/amanj8547" target="_blank" rel="noopener noreferrer">Devpost ↗</a>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="container">
+<p>Designed around curiosity. Built with code.</p>
+<p style="margin-top:12px"><a href="#">BACK TO TOP ↑</a></p>
+</div>
+</footer>
+
+<script>
+const phrases=[
+"AI/ML Enthusiast",
+"Future AI Engineer",
+"Learning Python",
+"Exploring Machine Learning",
+"Building AI Projects"
+];
+
+const el=document.getElementById("typing");
+let p=0,c=0,del=false;
+
+function type(){
+ const word=phrases[p];
+ el.textContent=word.substring(0,c);
+
+ if(!del && c<word.length){
+  c++;
+  setTimeout(type,95);
+ }else if(!del){
+  del=true;
+  setTimeout(type,1400);
+ }else if(c>0){
+  c--;
+  setTimeout(type,45);
+ }else{
+  del=false;
+  p=(p+1)%phrases.length;
+  setTimeout(type,350);
+ }
+}
+type();
+
+const slogans=[
+"KEEP BUILDING",
+"KEEP BREAKING",
+"KEEP MOVING",
+"KEEP LEARNING"
+];
+
+const beyond=document.getElementById("beyondAnimation");
+let s=0,n=0,erase=false;
+
+function animateSlogan(){
+ const word=slogans[s];
+ beyond.textContent=word.substring(0,n);
+
+ if(!erase && n<word.length){
+  n++;
+  setTimeout(animateSlogan,110);
+ }else if(!erase){
+  erase=true;
+  setTimeout(animateSlogan,1300);
+ }else if(n>0){
+  n--;
+  setTimeout(animateSlogan,55);
+ }else{
+  erase=false;
+  s=(s+1)%slogans.length;
+  setTimeout(animateSlogan,300);
+ }
+}
+animateSlogan();
+</script>
+
+</body>
+</html>
