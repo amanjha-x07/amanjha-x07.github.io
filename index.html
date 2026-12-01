@@ -1,436 +1,1772 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aman Jha | AI/ML Engineer</title>
-<meta name="description" content="Aman Jha — AI/ML student, builder and aspiring AI engineer.">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- background:#08090d;color:#f4f4f5;
- font-family:Arial,Helvetica,sans-serif;
- line-height:1.7;overflow-x:hidden
-}
-a{color:inherit;text-decoration:none}
-.container{width:min(1100px,90%);margin:auto}
-header{
- border-bottom:1px solid #252630;
- padding:20px 0
-}
-nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
-.logo{font-weight:800;font-size:20px}
-.logo span{color:#e53935}
-.navlinks{display:flex;gap:22px;flex-wrap:wrap}
-.navlinks a{color:#aaa;font-size:13px}
-.navlinks a:hover{color:#e53935}
-.hero{padding:100px 0 80px}
-.eyebrow{color:#e53935;font-size:12px;letter-spacing:3px}
-.hero h1{font-size:clamp(40px,7vw,76px);line-height:1.1;margin:22px 0}
-.hero h1 span{color:#e53935}
-.typing{color:#e53935;font-size:clamp(18px,3vw,26px);min-height:40px}
-.hero p{max-width:650px;color:#aaa;margin-top:20px}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.btn{
- display:inline-block;border:1px solid #34343e;
- padding:11px 20px;border-radius:6px;font-size:14px;
- transition:.25s
-}
-.btn:hover{border-color:#e53935;color:#e53935;transform:translateY(-2px)}
-section{padding:70px 0;border-top:1px solid #22232b}
-.section-label{font-size:12px;letter-spacing:2px;color:#888;margin-bottom:12px}
-h2{font-size:clamp(26px,4vw,38px);margin-bottom:24px}
-p{color:#bbb}
-.card{
- background:#101117;border:1px solid #252630;
- padding:25px;border-radius:12px
-}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.banner{
- margin:30px 0;padding:45px 25px;
- border:1px solid #292a33;border-radius:12px;
- background:linear-gradient(120deg,#101117,#17121a,#101117);
- text-align:center
-}
-.banner h2{margin:0}
-.banner p{letter-spacing:3px;font-size:12px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.step{background:#101117;border:1px solid #252630;padding:20px;border-radius:10px}
-.step small{color:#e53935;letter-spacing:2px}
-.step h3{margin:10px 0}
-.stack{display:flex;flex-wrap:wrap;gap:10px}
-.tag{border:1px solid #33343e;background:#111218;padding:9px 14px;border-radius:7px;font-size:13px;color:#ddd}
-.flow{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
-.flow span{border:1px solid #333;padding:12px 17px;border-radius:8px}
-.flow i{color:#e53935;font-style:normal}
-.project{display:flex;flex-direction:column;gap:14px}
-.project .btn{align-self:flex-start}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.stat{text-align:center}
-.stat h3{color:#e53935;font-size:24px}
-.connect{display:flex;flex-wrap:wrap;gap:14px}
-.connect a{flex:1;min-width:140px;text-align:center}
-.footer{text-align:center;padding:40px 0;color:#777;font-size:12px}
-#beyondAnimation{color:#e53935;font-size:clamp(23px,5vw,38px);font-weight:800;min-height:55px;letter-spacing:2px}
-@media(max-width:700px){
- .grid{grid-template-columns:1fr}
- .steps{grid-template-columns:1fr 1fr}
- .stats{grid-template-columns:1fr}
- .hero{padding:70px 0}
- nav{align-items:flex-start;flex-direction:column}
- .navlinks{gap:15px}
-}
-@media(max-width:450px){
- .steps{grid-template-columns:1fr}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Aman Kumar Jha — AI & Machine Learning student, aspiring AI Engineer and technology enthusiast.">
+  <title>Aman Kumar Jha | AI & Technology</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <style>
+    :root {
+      --bg: #090909;
+      --surface: #111111;
+      --surface-2: #171717;
+      --border: #292929;
+      --text: #f4f4f4;
+      --muted: #999999;
+      --orange: #f2a23a;
+      --red: #ef4444;
+      --mono: "DM Mono", monospace;
+      --heading: "Space Grotesk", sans-serif;
+      --body: "DM Sans", sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--body);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .container {
+      width: min(1120px, 88%);
+      margin: 0 auto;
+    }
+
+    .mono {
+      font-family: var(--mono);
+    }
+
+    .orange {
+      color: var(--orange);
+    }
+
+    .red {
+      color: var(--red);
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    /* HEADER */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(9, 9, 9, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-family: var(--heading);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -1px;
+      white-space: nowrap;
+    }
+
+    .brand span {
+      color: var(--orange);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font: 11px var(--mono);
+      color: #aaa;
+      letter-spacing: 1px;
+      transition: color 0.25s;
+    }
+
+    .nav-links a:hover {
+      color: var(--orange);
+    }
+
+    .nav-cta {
+      border: 1px solid var(--orange);
+      color: var(--orange);
+      padding: 10px 16px;
+      font: 11px var(--mono);
+      letter-spacing: 1px;
+      transition: 0.25s;
+    }
+
+    .nav-cta:hover {
+      background: var(--orange);
+      color: #090909;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 680px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+      background:
+        linear-gradient(90deg, #090909 0%, rgba(9,9,9,0.96) 35%, rgba(9,9,9,0.58) 100%),
+        url("hero-banner.png") center right / cover no-repeat;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(0deg, #090909 0%, transparent 22%, transparent 80%, rgba(9,9,9,0.25) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 100px 0 85px;
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--orange);
+      font: 11px var(--mono);
+      letter-spacing: 2px;
+      margin-bottom: 28px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: var(--orange);
+    }
+
+    .hero h1 {
+      font: 700 clamp(52px, 8vw, 100px)/0.98 var(--heading);
+      letter-spacing: -5px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 span {
+      display: block;
+      color: var(--orange);
+    }
+
+    .typing-line {
+      min-height: 42px;
+      margin-top: 27px;
+      font: 500 clamp(17px, 2.5vw, 23px) var(--mono);
+      color: var(--red);
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 9px;
+      height: 23px;
+      background: var(--red);
+      margin-left: 5px;
+      vertical-align: -4px;
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    .hero-description {
+      max-width: 540px;
+      color: #aaa;
+      font-size: 15px;
+      line-height: 1.9;
+      margin-top: 19px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 21px;
+      font: 11px var(--mono);
+      letter-spacing: 1px;
+      border: 1px solid var(--orange);
+      transition: 0.25s;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: #090909;
+    }
+
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--orange);
+    }
+
+    .btn-outline {
+      color: var(--text);
+      border-color: #555;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--orange);
+      color: var(--orange);
+    }
+
+    .hero-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 75px;
+      padding-top: 23px;
+      border-top: 1px solid #303030;
+    }
+
+    .hero-bottom div {
+      color: #888;
+      font: 10px var(--mono);
+      letter-spacing: 1.2px;
+    }
+
+    .hero-bottom strong {
+      display: block;
+      color: #eee;
+      font-size: 12px;
+      font-weight: 400;
+      margin-top: 7px;
+    }
+
+    /* COMMON SECTION STYLES */
+
+    section {
+      padding: 105px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-label {
+      color: var(--orange);
+      font: 11px var(--mono);
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    .section-heading {
+      font: 600 clamp(34px, 5vw, 54px)/1.1 var(--heading);
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+    }
+
+    .section-intro {
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .number {
+      color: #555;
+      font: 12px var(--mono);
+    }
+
+    /* ABOUT */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.8fr;
+      gap: 70px;
+      align-items: start;
+      margin-top: 45px;
+    }
+
+    .copy p {
+      color: #aaa;
+      font-size: 15px;
+      line-height: 2;
+      margin-bottom: 19px;
+    }
+
+    .info-panel {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 25px;
+    }
+
+    .info-row {
+      padding: 15px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-row:last-child {
+      border-bottom: 0;
+    }
+
+    .info-row small {
+      display: block;
+      color: #777;
+      font: 10px var(--mono);
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    .info-row strong {
+      font: 500 14px var(--heading);
+    }
+
+    /* WHAT I BUILD */
+
+    .build-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 45px;
+    }
+
+    .build-card {
+      min-height: 230px;
+      padding: 27px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: 0.3s;
+    }
+
+    .build-card:hover {
+      border-color: var(--orange);
+      transform: translateY(-5px);
+    }
+
+    .card-icon {
+      color: var(--orange);
+      font: 28px var(--mono);
+      margin-bottom: 28px;
+    }
+
+    .build-card h3 {
+      font: 600 20px var(--heading);
+      margin-bottom: 12px;
+    }
+
+    .build-card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    /* HOW I WORK */
+
+    .work-list {
+      margin-top: 42px;
+      border-top: 1px solid var(--border);
+    }
+
+    .work-item {
+      display: grid;
+      grid-template-columns: 70px 1fr;
+      gap: 20px;
+      padding: 25px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .step {
+      color: var(--orange);
+      font: 13px var(--mono);
+    }
+
+    .work-item h3 {
+      font: 600 19px var(--heading);
+      margin-bottom: 6px;
+    }
+
+    .work-item p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* BEYOND THE CODE */
+
+    .beyond {
+      background: #0d0d0d;
+      text-align: center;
+      padding: 100px 25px;
+      border: 1px solid var(--border);
+      margin-top: 42px;
+    }
+
+    .slogan {
+      min-height: 55px;
+      color: var(--red);
+      font: 600 clamp(23px, 4vw, 38px) var(--mono);
+      letter-spacing: 2px;
+    }
+
+    /* ENGINEERING STACK */
+
+    .stack-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 13px;
+      margin-top: 40px;
+    }
+
+    .stack-item {
+      min-height: 115px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: #ddd;
+      font: 12px var(--mono);
+      transition: 0.25s;
+    }
+
+    .stack-item i {
+      font-size: 30px;
+    }
+
+    .stack-item:hover {
+      border-color: var(--orange);
+      color: var(--orange);
+      transform: translateY(-3px);
+    }
+
+    .note {
+      color: #777;
+      font: 11px var(--mono);
+      margin-top: 20px;
+    }
+
+    /* SYSTEM FLOW */
+
+    .flow {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin-top: 42px;
+    }
+
+    .flow-box {
+      flex: 1;
+      min-height: 125px;
+      padding: 20px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .flow-box strong {
+      color: var(--orange);
+      font: 11px var(--mono);
+      margin-bottom: 12px;
+    }
+
+    .flow-box span {
+      color: #ddd;
+      font: 13px var(--heading);
+    }
+
+    .flow-arrow {
+      color: var(--orange);
+      font-size: 20px;
+    }
+
+    /* CURRENTLY BUILDING */
+
+    .current-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      padding: 30px;
+      margin-top: 40px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .status {
+      display: inline-block;
+      color: #9bd8a8;
+      border: 1px solid #315b3b;
+      padding: 6px 10px;
+      font: 10px var(--mono);
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+
+    .current-symbol {
+      color: var(--orange);
+      font: 42px var(--mono);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .tags span {
+      color: #aaa;
+      border: 1px solid #383838;
+      padding: 6px 10px;
+      font: 10px var(--mono);
+    }
+
+    .project-link {
+      display: inline-block;
+      color: var(--orange);
+      font: 11px var(--mono);
+      margin-top: 20px;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
+    /* PROJECTS */
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 40px;
+    }
+
+    .project-card {
+      padding: 28px;
+      min-height: 230px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      border-color: var(--orange);
+      transform: translateY(-4px);
+    }
+
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      color: var(--orange);
+      font: 11px var(--mono);
+      margin-bottom: 32px;
+    }
+
+    .project-card h3 {
+      font: 600 23px var(--heading);
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    /* GITHUB STATS */
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 40px;
+    }
+
+    .stats-wide {
+      grid-column: 1 / -1;
+    }
+
+    .stats-grid img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    /* ACHIEVEMENTS */
+
+    .milestone-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 40px;
+    }
+
+    .milestone {
+      padding: 25px;
+      min-height: 190px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .symbol {
+      color: var(--orange);
+      font: 25px var(--mono);
+      margin-bottom: 22px;
+    }
+
+    .milestone h3 {
+      font: 600 17px var(--heading);
+      margin-bottom: 9px;
+    }
+
+    .milestone p {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    /* CONNECT */
+
+    .connect-box {
+      padding: 55px 35px;
+      margin-top: 35px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .connect-box h2 {
+      font: 600 clamp(30px, 5vw, 48px) var(--heading);
+      margin-bottom: 15px;
+    }
+
+    .connect-box p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .socials a {
+      padding: 11px 15px;
+      border: 1px solid #3a3a3a;
+      color: #ccc;
+      font: 11px var(--mono);
+      transition: 0.25s;
+    }
+
+    .socials a:hover {
+      border-color: var(--orange);
+      color: var(--orange);
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 28px 0;
+      color: #888;
+      font: 10px var(--mono);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .back-top {
+      color: var(--orange);
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 760px) {
+      .container {
+        width: 90%;
+      }
+
+      nav {
+        min-height: 68px;
+        flex-wrap: wrap;
+        padding: 14px 0;
+      }
+
+      .nav-links {
+        order: 3;
+        width: 100%;
+        gap: 18px;
+        overflow-x: auto;
+        padding: 5px 0;
+      }
+
+      .nav-links a {
+        font-size: 10px;
+        white-space: nowrap;
+      }
+
+      .nav-cta {
+        padding: 8px 11px;
+      }
+
+      .hero {
+        min-height: 620px;
+        background-position: 62% center;
+      }
+
+      .hero-content {
+        padding: 85px 0 60px;
+      }
+
+      .hero h1 {
+        letter-spacing: -3px;
+      }
+
+      .hero-description {
+        font-size: 14px;
+      }
+
+      .hero-bottom {
+        gap: 20px;
+        margin-top: 55px;
+      }
+
+      section {
+        padding: 75px 0;
+      }
+
+      .about-grid,
+      .build-grid,
+      .project-grid,
+      .milestone-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .about-grid {
+        gap: 30px;
+      }
+
+      .stack-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .flow {
+        flex-direction: column;
+      }
+
+      .flow-box {
+        width: 100%;
+        min-height: 95px;
+      }
+
+      .flow-arrow {
+        transform: rotate(90deg);
+      }
+
+      .current-card {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stats-wide {
+        grid-column: auto;
+      }
+
+      .connect-box {
+        padding: 40px 20px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .hero h1 {
+        font-size: 48px;
+      }
+
+      .eyebrow {
+        font-size: 9px;
+        letter-spacing: 1px;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .work-item {
+        grid-template-columns: 48px 1fr;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<header>
-<div class="container">
-<nav>
-<a class="logo" href="#">AMAN<span>.</span></a>
-<div class="navlinks">
-<a href="#who">Who I Am</a>
-<a href="#build">What I Build</a>
-<a href="#work">How I Work</a>
-<a href="#beyond">Beyond</a>
-<a href="#projects">Projects</a>
-<a href="#connect">Connect</a>
-</div>
-</nav>
-</div>
-</header>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#home" class="brand">AMAN<span>.</span></a>
 
-<main class="container">
+        <ul class="nav-links">
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#build">BUILD</a></li>
+          <li><a href="#stack">STACK</a></li>
+          <li><a href="#projects">PROJECTS</a></li>
+          <li><a href="#connect">CONNECT</a></li>
+        </ul>
 
-<!-- HERO -->
-<div class="hero">
-<div class="eyebrow">WELCOME TO MY DIGITAL SPACE</div>
-<h1>Hey, I'm Aman<br>Jha<span>.</span></h1>
-<div class="typing" id="typing"></div>
-<p>
-Exploring technology, learning to code, and building my path
-towards Artificial Intelligence and Machine Learning.
-</p>
-<div class="btns">
-<a class="btn" href="#projects">Explore Projects ↗</a>
-<a class="btn" href="#connect">Let's Connect ↗</a>
-</div>
-</div>
+        <a href="#connect" class="nav-cta">LET'S TALK ↗</a>
+      </nav>
+    </div>
+  </header>
 
-<!-- 01 WHO I AM -->
-<section id="who">
-<div class="section-label">01 — WHO I AM</div>
-<h2>A student. A builder. A curious mind.</h2>
-<div class="grid">
-<div class="card">
-<p>
-I'm a B.Tech student in Artificial Intelligence and Machine
-Learning, learning programming, computer science and the
-technology behind intelligent systems.
-</p>
-</div>
-<div class="card">
-<p>
-My journey is about understanding things from the basics,
-building projects, learning from mistakes and gradually
-becoming an AI Engineer.
-</p>
-</div>
-</div>
-</section>
+  <main>
 
-<!-- 02 WHAT I BUILD -->
-<section id="build">
-<div class="section-label">02 — WHAT I BUILD</div>
-<h2>Turning ideas into experiments.</h2>
-<div class="grid">
-<div class="card">
-<h3>AI & Machine Learning</h3>
-<p>Exploring intelligent systems and learning how AI works.</p>
-</div>
-<div class="card">
-<h3>Learning Projects</h3>
-<p>Building projects while developing programming skills.</p>
-</div>
-<div class="card">
-<h3>Problem Solving</h3>
-<p>Learning to approach problems logically and step by step.</p>
-</div>
-<div class="card">
-<h3>Experimentation</h3>
-<p>Testing ideas, exploring tools and improving through practice.</p>
-</div>
-</div>
-<div class="banner">
-<p>LEARN • BUILD • EXPERIMENT</p>
-<h2>Technology is my playground.</h2>
-</div>
-</section>
+    <!-- HOME HERO -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
 
-<!-- 03 HOW I WORK -->
-<section id="work">
-<div class="section-label">03 — HOW I WORK</div>
-<h2>My approach to building.</h2>
-<div class="steps">
-<div class="step">
-<small>01</small>
-<h3>Curiosity</h3>
-<p>Ask questions and understand the problem.</p>
-</div>
-<div class="step">
-<small>02</small>
-<h3>Build</h3>
-<p>Turn an idea into something real.</p>
-</div>
-<div class="step">
-<small>03</small>
-<h3>Experiment</h3>
-<p>Test, explore and learn from mistakes.</p>
-</div>
-<div class="step">
-<small>04</small>
-<h3>Improve</h3>
-<p>Refine, learn and keep moving forward.</p>
-</div>
-</div>
-</section>
+          <div class="eyebrow">
+            PORTFOLIO / 2026 — AI & TECHNOLOGY
+          </div>
 
-<!-- 04 BEYOND THE CODE -->
-<section id="beyond">
-<div class="section-label">04 — BEYOND THE CODE</div>
-<div class="card">
-<p>
-When I'm away from the keyboard, you'll probably find me
-listening to music, playing games, exploring new ideas,
-or thinking about the next thing I can build.
-</p>
-<br>
-<p>Programming is more than a skill to me.</p>
-<br>
-<p>
-It's the thing that lets me take something that exists
-only in my head —
-</p>
-<br>
-<p>and make it real.</p>
-<br>
-<div id="beyondAnimation"></div>
-</div>
-</section>
+          <h1>
+            AMAN
+            <span>KUMAR JHA</span>
+          </h1>
 
-<!-- ENGINEERING STACK -->
-<section id="stack">
-<div class="section-label">⚡ ENGINEERING STACK</div>
-<h2>Tools I'm learning & exploring.</h2>
-<div class="card">
-<h3>Programming</h3>
-<div class="stack" style="margin:15px 0 25px">
-<span class="tag">Python</span>
-<span class="tag">Java</span>
-</div>
-<h3>AI / ML</h3>
-<div class="stack" style="margin:15px 0 25px">
-<span class="tag">Artificial Intelligence</span>
-<span class="tag">Machine Learning</span>
-</div>
-<h3>Development Tools</h3>
-<div class="stack" style="margin:15px 0 25px">
-<span class="tag">Git</span>
-<span class="tag">GitHub</span>
-<span class="tag">VS Code</span>
-</div>
-<h3>Core Learning</h3>
-<div class="stack" style="margin:15px 0">
-<span class="tag">DSA</span>
-<span class="tag">Computer Science</span>
-</div>
-</div>
-</section>
+          <div class="typing-line">
+            <span id="heroTyping"></span><span class="cursor"></span>
+          </div>
 
-<!-- SYSTEM FLOW -->
-<section>
-<div class="section-label">SYSTEM FLOW</div>
-<h2>How an idea becomes a project.</h2>
-<div class="flow">
-<span>IDEA</span><i>→</i>
-<span>LEARN</span><i>→</i>
-<span>BUILD</span><i>→</i>
-<span>TEST</span><i>→</i>
-<span>IMPROVE</span>
-</div>
-</section>
+          <p class="hero-description">
+            B.Tech Artificial Intelligence & Machine Learning student
+            exploring programming, intelligent systems and emerging
+            technologies. Learning through curiosity, experimentation
+            and building real projects.
+          </p>
 
-<!-- CURRENTLY BUILDING -->
-<section>
-<div class="section-label">🚀 CURRENTLY BUILDING</div>
-<h2>Learning. Exploring. Growing.</h2>
-<div class="grid">
-<div class="card">
-<h3>Python & DSA</h3>
-<p>Strengthening programming fundamentals and problem-solving.</p>
-</div>
-<div class="card">
-<h3>AI & Machine Learning</h3>
-<p>Exploring the fundamentals of intelligent systems.</p>
-</div>
-<div class="card">
-<h3>Core Computer Science</h3>
-<p>Building a stronger foundation in CS subjects.</p>
-</div>
-<div class="card">
-<h3>New Projects</h3>
-<p>Turning learning into practical experiments.</p>
-</div>
-</div>
-</section>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              EXPLORE PROJECTS ↗
+            </a>
 
-<!-- PROJECT ARSENAL -->
-<section id="projects">
-<div class="section-label">⚡ PROJECT ARSENAL</div>
-<h2>Things I've been building.</h2>
-<div class="card project">
-<h3>StudyMate AI</h3>
-<p>
-An AI-powered learning assistant designed to help students
-understand concepts, solve questions, create smart notes
-and practice through quizzes.
-</p>
-<div class="stack">
-<span class="tag">AI</span>
-<span class="tag">Learning</span>
-<span class="tag">Web App</span>
-</div>
-<a class="btn" href="https://github.com/amanjha-x07/studymate-ai-project" target="_blank" rel="noopener noreferrer">View Project ↗</a>
-</div>
-</section>
+            <a href="#about" class="btn btn-outline">
+              MORE ABOUT ME
+            </a>
+          </div>
 
-<!-- GITHUB STATS -->
-<section>
-<div class="section-label">GITHUB STATS</div>
-<h2>My coding activity.</h2>
-<div class="stats">
-<div class="card stat">
-<h3>GitHub</h3>
-<p>Open source & projects</p>
-<a class="btn" href="https://github.com/amanjha-x07" target="_blank" rel="noopener noreferrer">Profile ↗</a>
-</div>
-<div class="card stat">
-<h3>Repositories</h3>
-<p>Projects & experiments</p>
-<a class="btn" href="https://github.com/amanjha-x07?tab=repositories" target="_blank" rel="noopener noreferrer">Explore ↗</a>
-</div>
-<div class="card stat">
-<h3>Learning</h3>
-<p>One step at a time</p>
-<a class="btn" href="https://github.com/amanjha-x07" target="_blank" rel="noopener noreferrer">Follow ↗</a>
-</div>
-</div>
-</section>
+          <div class="hero-bottom">
+            <div>
+              BASED IN
+              <strong>INDIA</strong>
+            </div>
 
-<!-- ACHIEVEMENTS -->
-<section>
-<div class="section-label">🏆 ACHIEVEMENTS UNLOCKED</div>
-<h2>Milestones along the way.</h2>
-<div class="card">
-<p>
-Building projects, learning new technologies and participating
-in hackathons are part of my journey.
-</p>
-<br>
-<a class="btn" href="https://devpost.com/amanj8547" target="_blank" rel="noopener noreferrer">My Devpost ↗</a>
-</div>
-</section>
+            <div>
+              FIELD
+              <strong>AI & MACHINE LEARNING</strong>
+            </div>
 
-<!-- CONNECT -->
-<section id="connect">
-<div class="section-label">✦ LET'S CONNECT</div>
-<h2>Find me across the internet.</h2>
-<div class="connect">
-<a class="btn" href="https://github.com/amanjha-x07" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-<a class="btn" href="https://www.linkedin.com/in/aman-kumar-jha07" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-<a class="btn" href="https://x.com/amanjha_x07" target="_blank" rel="noopener noreferrer">X / Twitter ↗</a>
-<a class="btn" href="https://devpost.com/amanj8547" target="_blank" rel="noopener noreferrer">Devpost ↗</a>
-</div>
-</section>
+            <div>
+              MINDSET
+              <strong>ALWAYS LEARNING</strong>
+            </div>
+          </div>
 
-</main>
+        </div>
+      </div>
+    </section>
+        <!-- 01 / WHO I AM -->
+    <section id="about">
+      <div class="container">
 
-<footer class="footer">
-<div class="container">
-<p>Designed around curiosity. Built with code.</p>
-<p style="margin-top:12px"><a href="#">BACK TO TOP ↑</a></p>
-</div>
-</footer>
+        <div class="section-label">01 — WHO I AM</div>
 
-<script>
-const phrases=[
-"AI/ML Enthusiast",
-"Future AI Engineer",
-"Learning Python",
-"Exploring Machine Learning",
-"Building AI Projects"
-];
+        <h2 class="section-heading">
+          Curious mind.<br>
+          <span class="orange">Future engineer.</span>
+        </h2>
 
-const el=document.getElementById("typing");
-let p=0,c=0,del=false;
+        <p class="section-intro">
+          A student exploring the intersection of intelligence,
+          technology and creativity.
+        </p>
 
-function type(){
- const word=phrases[p];
- el.textContent=word.substring(0,c);
+        <div class="about-grid">
 
- if(!del && c<word.length){
-  c++;
-  setTimeout(type,95);
- }else if(!del){
-  del=true;
-  setTimeout(type,1400);
- }else if(c>0){
-  c--;
-  setTimeout(type,45);
- }else{
-  del=false;
-  p=(p+1)%phrases.length;
-  setTimeout(type,350);
- }
-}
-type();
+          <div class="copy">
+            <p>
+              I'm Aman Kumar Jha, a B.Tech student specializing
+              in Artificial Intelligence and Machine Learning at
+              IES College of Technology, Bhopal.
+            </p>
 
-const slogans=[
-"KEEP BUILDING",
-"KEEP BREAKING",
-"KEEP MOVING",
-"KEEP LEARNING"
-];
+            <p>
+              My journey into technology is driven by curiosity
+              about how software, algorithms and intelligent
+              systems work. I'm currently learning Python,
+              Java, Data Structures and Algorithms, and core
+              computer science concepts.
+            </p>
 
-const beyond=document.getElementById("beyondAnimation");
-let s=0,n=0,erase=false;
+            <p>
+              Rather than just learning theory, I want to turn
+              what I learn into projects, experiments and useful
+              real-world applications. My long-term goal is to
+              grow into an AI Engineer.
+            </p>
+          </div>
 
-function animateSlogan(){
- const word=slogans[s];
- beyond.textContent=word.substring(0,n);
+          <div class="info-panel">
 
- if(!erase && n<word.length){
-  n++;
-  setTimeout(animateSlogan,110);
- }else if(!erase){
-  erase=true;
-  setTimeout(animateSlogan,1300);
- }else if(n>0){
-  n--;
-  setTimeout(animateSlogan,55);
- }else{
-  erase=false;
-  s=(s+1)%slogans.length;
-  setTimeout(animateSlogan,300);
- }
-}
-animateSlogan();
-</script>
+            <div class="info-row">
+              <small>NAME</small>
+              <strong>Aman Kumar Jha</strong>
+            </div>
+
+            <div class="info-row">
+              <small>EDUCATION</small>
+              <strong>B.Tech — AI & ML</strong>
+            </div>
+
+            <div class="info-row">
+              <small>INSTITUTION</small>
+              <strong>IES College of Technology</strong>
+            </div>
+
+            <div class="info-row">
+              <small>LOCATION</small>
+              <strong>Bhopal, India</strong>
+            </div>
+
+            <div class="info-row">
+              <small>CAREER GOAL</small>
+              <strong>Aspiring AI Engineer</strong>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 02 / WHAT I BUILD -->
+    <section id="build">
+      <div class="container">
+
+        <div class="section-label">02 — WHAT I BUILD</div>
+
+        <h2 class="section-heading">
+          Ideas into <span class="orange">experiments.</span>
+        </h2>
+
+        <p class="section-intro">
+          Exploring different areas of technology and turning
+          ideas into practical learning projects.
+        </p>
+
+        <div class="build-grid">
+
+          <div class="build-card">
+            <div class="card-icon">01 /</div>
+
+            <h3>AI & Machine Learning</h3>
+
+            <p>
+              Exploring artificial intelligence, machine learning
+              concepts and ways intelligent systems can help
+              solve everyday problems.
+            </p>
+          </div>
+
+          <div class="build-card">
+            <div class="card-icon">02 /</div>
+
+            <h3>Software & Programming</h3>
+
+            <p>
+              Learning programming fundamentals, Java, Python,
+              algorithms and problem-solving through practice
+              and experimentation.
+            </p>
+          </div>
+
+          <div class="build-card">
+            <div class="card-icon">03 /</div>
+
+            <h3>Learning Projects</h3>
+
+            <p>
+              Building web-based tools and experimenting with
+              AI-powered applications to turn ideas into
+              functional projects.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 03 / HOW I WORK -->
+    <section id="approach">
+      <div class="container">
+
+        <div class="section-label">03 — HOW I WORK</div>
+
+        <h2 class="section-heading">
+          The process behind<br>
+          <span class="orange">every experiment.</span>
+        </h2>
+
+        <div class="work-list">
+
+          <div class="work-item">
+            <div class="step">01 /</div>
+
+            <div>
+              <h3>Explore</h3>
+
+              <p>
+                Start with curiosity, questions and ideas worth
+                understanding.
+              </p>
+            </div>
+          </div>
+
+          <div class="work-item">
+            <div class="step">02 /</div>
+
+            <div>
+              <h3>Learn</h3>
+
+              <p>
+                Research concepts, understand the fundamentals
+                and learn the tools needed for the task.
+              </p>
+            </div>
+          </div>
+
+          <div class="work-item">
+            <div class="step">03 /</div>
+
+            <div>
+              <h3>Build</h3>
+
+              <p>
+                Experiment with code, create projects and
+                transform ideas into working solutions.
+              </p>
+            </div>
+          </div>
+
+          <div class="work-item">
+            <div class="step">04 /</div>
+
+            <div>
+              <h3>Improve</h3>
+
+              <p>
+                Test, debug, reflect and keep improving with
+                every new challenge.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 04 / BEYOND THE CODE -->
+    <section id="beyond">
+      <div class="container">
+
+        <div class="section-label">04 — BEYOND THE CODE</div>
+
+        <h2 class="section-heading">
+          A mindset built<br>
+          for <span class="orange">progress.</span>
+        </h2>
+
+        <p class="section-intro">
+          Every mistake is a lesson. Every experiment is a step
+          forward. The goal isn't perfection — it's progress.
+        </p>
+
+        <div class="beyond">
+
+          <div class="slogan">
+            <span id="sloganTyping"></span>
+            <span class="cursor"></span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+        <!-- 05 / ENGINEERING STACK -->
+    <section id="stack">
+      <div class="container">
+
+        <div class="section-label">05 — ENGINEERING STACK</div>
+
+        <h2 class="section-heading">
+          Tools of the<br>
+          <span class="orange">learning journey.</span>
+        </h2>
+
+        <p class="section-intro">
+          Technologies and tools I'm learning, exploring and
+          using to build projects. This is my evolving toolkit.
+        </p>
+
+        <div class="stack-grid">
+
+          <div class="stack-item">
+            <i class="devicon-python-plain colored"></i>
+            <span>PYTHON</span>
+          </div>
+
+          <div class="stack-item">
+            <i class="devicon-java-plain colored"></i>
+            <span>JAVA</span>
+          </div>
+
+          <div class="stack-item">
+            <i class="devicon-html5-plain colored"></i>
+            <span>HTML5</span>
+          </div>
+
+          <div class="stack-item">
+            <i class="devicon-css3-plain colored"></i>
+            <span>CSS3</span>
+          </div>
+
+          <div class="stack-item">
+            <i class="devicon-javascript-plain colored"></i>
+            <span>JAVASCRIPT</span>
+          </div>
+
+          <div class="stack-item">
+            <i class="devicon-git-plain colored"></i>
+            <span>GIT</span>
+          </div>
+
+          <div class="stack-item">
+            <i class="devicon-github-original"></i>
+            <span>GITHUB</span>
+          </div>
+
+          <div class="stack-item">
+            <i class="devicon-vscode-plain colored"></i>
+            <span>VS CODE</span>
+          </div>
+
+        </div>
+
+        <p class="note">
+          // LEARNING, EXPERIMENTING & IMPROVING — ONE STEP AT A TIME.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- 06 / SYSTEM FLOW -->
+    <section id="system">
+      <div class="container">
+
+        <div class="section-label">06 — SYSTEM FLOW</div>
+
+        <h2 class="section-heading">
+          How I approach<br>
+          <span class="orange">an idea.</span>
+        </h2>
+
+        <p class="section-intro">
+          A simple process behind my learning, experiments
+          and project-building journey.
+        </p>
+
+        <div class="flow">
+
+          <div class="flow-box">
+            <strong>01 / INPUT</strong>
+            <span>Ideas &amp; Questions</span>
+          </div>
+
+          <div class="flow-arrow">→</div>
+
+          <div class="flow-box">
+            <strong>02 / PROCESS</strong>
+            <span>Learn &amp; Explore</span>
+          </div>
+
+          <div class="flow-arrow">→</div>
+
+          <div class="flow-box">
+            <strong>03 / BUILD</strong>
+            <span>Code &amp; Experiment</span>
+          </div>
+
+          <div class="flow-arrow">→</div>
+
+          <div class="flow-box">
+            <strong>04 / OUTPUT</strong>
+            <span>Projects &amp; Progress</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 07 / CURRENTLY BUILDING -->
+    <section id="current">
+      <div class="container">
+
+        <div class="section-label">07 — CURRENTLY BUILDING</div>
+
+        <h2 class="section-heading">
+          One idea at a time.
+        </h2>
+
+        <p class="section-intro">
+          A project focused on making learning more accessible
+          through AI-powered assistance.
+        </p>
+
+        <div class="current-card">
+
+          <div>
+
+            <div class="status">
+              ● ONGOING PROJECT
+            </div>
+
+            <h3 style="font:600 28px var(--heading); margin-bottom:12px;">
+              StudyMate AI
+            </h3>
+
+            <p class="muted" style="font-size:14px; line-height:1.9;">
+              An AI-powered learning assistant designed to help
+              students understand concepts, solve questions,
+              generate smart notes and practice through quizzes.
+            </p>
+
+            <div class="tags">
+              <span>ARTIFICIAL INTELLIGENCE</span>
+              <span>EDTECH</span>
+              <span>GEMINI</span>
+              <span>LEARNING TOOL</span>
+            </div>
+
+            <a
+              href="https://github.com/amanjha-x07/studymate-ai-project"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              EXPLORE REPOSITORY ↗
+            </a>
+
+          </div>
+
+          <div class="current-symbol">AI/</div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 08 / PROJECT ARSENAL -->
+    <section id="projects">
+      <div class="container">
+
+        <div class="section-label">08 — PROJECT ARSENAL</div>
+
+        <h2 class="section-heading">
+          Built with curiosity.<br>
+          <span class="orange">Driven by ideas.</span>
+        </h2>
+
+        <p class="section-intro">
+          Projects, experiments and digital work from my
+          journey into technology.
+        </p>
+
+        <div class="project-grid">
+
+          <div class="project-card">
+
+            <div class="project-top">
+              <span>01 / AI PROJECT</span>
+              <span>↗</span>
+            </div>
+
+            <h3>StudyMate AI</h3>
+
+            <p>
+              An AI-powered learning assistant featuring
+              concept explanations, question solving,
+              smart notes, quizzes and adaptive practice.
+            </p>
+
+            <div class="tags">
+              <span>AI</span>
+              <span>EDTECH</span>
+              <span>GEMINI</span>
+            </div>
+
+            <a
+              href="https://github.com/amanjha-x07/studymate-ai-project"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              VIEW PROJECT ↗
+            </a>
+
+          </div>
+
+
+          <div class="project-card">
+
+            <div class="project-top">
+              <span>02 / WEB PROJECT</span>
+              <span>↗</span>
+            </div>
+
+            <h3>Developer Portfolio</h3>
+
+            <p>
+              A personal digital space showcasing my learning
+              journey, projects, interests, skills and
+              ambitions in AI and technology.
+            </p>
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>WEB DESIGN</span>
+            </div>
+
+            <a
+              href="https://amanjha-x07.github.io/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              VIEW PORTFOLIO ↗
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+        <!-- 09 / GITHUB STATS -->
+    <section id="github">
+      <div class="container">
+
+        <div class="section-label">09 — GITHUB ACTIVITY</div>
+
+        <h2 class="section-heading">
+          The journey,<br>
+          <span class="orange">in commits.</span>
+        </h2>
+
+        <p class="section-intro">
+          My coding journey, experiments and projects
+          documented along the way.
+        </p>
+
+        <div class="stats-grid">
+
+          <div>
+            <img
+              src="https://github-readme-stats.vercel.app/api?username=amanjha-x07&show_icons=true&theme=dark&hide_border=true&bg_color=090909&title_color=f2a23a&icon_color=f2a23a&text_color=dddddd"
+              alt="GitHub statistics"
+              loading="lazy"
+            >
+          </div>
+
+          <div>
+            <img
+              src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanjha-x07&layout=compact&theme=dark&hide_border=true&bg_color=090909&title_color=f2a23a&text_color=dddddd"
+              alt="Most used programming languages"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="stats-wide">
+            <img
+              src="https://streak-stats.demolab.com?user=amanjha-x07&theme=dark&hide_border=true&background=090909&ring=f2a23a&fire=f2a23a&currStreakLabel=f2a23a"
+              alt="GitHub streak statistics"
+              loading="lazy"
+            >
+          </div>
+
+        </div>
+
+        <p class="note">
+          // STATISTICS PROVIDED BY EXTERNAL GITHUB SERVICES.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- 10 / ACHIEVEMENTS -->
+    <section id="achievements">
+      <div class="container">
+
+        <div class="section-label">10 — ACHIEVEMENTS UNLOCKED</div>
+
+        <h2 class="section-heading">
+          Milestones of<br>
+          <span class="orange">the journey.</span>
+        </h2>
+
+        <p class="section-intro">
+          Every milestone represents a step in learning,
+          building and exploring technology.
+        </p>
+
+        <div class="milestone-grid">
+
+          <div class="milestone">
+            <div class="symbol">01 /</div>
+
+            <h3>AI & ML Student</h3>
+
+            <p>
+              Pursuing B.Tech in Artificial Intelligence
+              and Machine Learning at IES College
+              of Technology, Bhopal.
+            </p>
+          </div>
+
+          <div class="milestone">
+            <div class="symbol">02 /</div>
+
+            <h3>Hackathon Submission</h3>
+
+            <p>
+              Submitted StudyMate AI to the Global AI
+              2026 Builder's Challenge on Devpost.
+            </p>
+
+            <a
+              href="https://devpost.com/amanj8547"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              VIEW DEVPOST ↗
+            </a>
+          </div>
+
+          <div class="milestone">
+            <div class="symbol">03 /</div>
+
+            <h3>Building & Learning</h3>
+
+            <p>
+              Exploring programming, computer science
+              fundamentals and AI through continuous
+              learning and projects.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 11 / LET'S CONNECT -->
+    <section id="connect">
+      <div class="container">
+
+        <div class="section-label">11 — LET'S CONNECT</div>
+
+        <div class="connect-box">
+
+          <h2>
+            Have an idea?<br>
+            <span class="orange">Let's connect.</span>
+          </h2>
+
+          <p>
+            Explore my work, follow my learning journey
+            or connect with me across platforms.
+          </p>
+
+          <div class="socials">
+
+            <a
+              href="https://github.com/amanjha-x07"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GITHUB ↗
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/aman-kumar-jha07"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LINKEDIN ↗
+            </a>
+
+            <a
+              href="https://x.com/amanjha_x07"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              X / TWITTER ↗
+            </a>
+
+            <a
+              href="https://devpost.com/amanj8547"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              DEVPOST ↗
+            </a>
+
+            <a
+              href="https://www.kaggle.com/amanjhax007"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              KAGGLE ↗
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+
+      <div class="footer-inner">
+
+        <div>
+          AMAN KUMAR JHA © 2026
+        </div>
+
+        <div>
+          BUILT WITH CURIOSITY &amp; CODE.
+        </div>
+
+        <a href="#home" class="back-top">
+          BACK TO TOP ↑
+        </a>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ANIMATIONS -->
+  <script>
+
+    // HERO TYPEWRITER
+    const heroWords = [
+      "AI/ML Enthusiast",
+      "Future AI Engineer",
+      "Learning Python",
+      "Exploring Machine Learning",
+      "Building AI Projects"
+    ];
+
+    const heroElement = document.getElementById("heroTyping");
+
+    let heroWordIndex = 0;
+    let heroCharIndex = 0;
+    let heroDeleting = false;
+
+    function typeHero() {
+
+      const currentWord = heroWords[heroWordIndex];
+
+      if (!heroDeleting) {
+
+        heroElement.textContent =
+          currentWord.substring(0, heroCharIndex + 1);
+
+        heroCharIndex++;
+
+        if (heroCharIndex === currentWord.length) {
+
+          heroDeleting = true;
+
+          setTimeout(typeHero, 1700);
+          return;
+        }
+
+        setTimeout(typeHero, 95);
+
+      } else {
+
+        heroElement.textContent =
+          currentWord.substring(0, heroCharIndex - 1);
+
+        heroCharIndex--;
+
+        if (heroCharIndex === 0) {
+
+          heroDeleting = false;
+
+          heroWordIndex =
+            (heroWordIndex + 1) % heroWords.length;
+
+          setTimeout(typeHero, 400);
+          return;
+        }
+
+        setTimeout(typeHero, 45);
+      }
+    }
+
+
+    // BEYOND THE CODE TYPEWRITER
+    const sloganWords = [
+      "KEEP BUILDING",
+      "KEEP BREAKING",
+      "KEEP MOVING",
+      "KEEP LEARNING"
+    ];
+
+    const sloganElement = document.getElementById("sloganTyping");
+
+    let sloganWordIndex = 0;
+    let sloganCharIndex = 0;
+    let sloganDeleting = false;
+
+    function typeSlogan() {
+
+      const currentWord = sloganWords[sloganWordIndex];
+
+      if (!sloganDeleting) {
+
+        sloganElement.textContent =
+          currentWord.substring(0, sloganCharIndex + 1);
+
+        sloganCharIndex++;
+
+        if (sloganCharIndex === currentWord.length) {
+
+          sloganDeleting = true;
+
+          setTimeout(typeSlogan, 1500);
+          return;
+        }
+
+        setTimeout(typeSlogan, 110);
+
+      } else {
+
+        sloganElement.textContent =
+          currentWord.substring(0, sloganCharIndex - 1);
+
+        sloganCharIndex--;
+
+        if (sloganCharIndex === 0) {
+
+          sloganDeleting = false;
+
+          sloganWordIndex =
+            (sloganWordIndex + 1) % sloganWords.length;
+
+          setTimeout(typeSlogan, 350);
+          return;
+        }
+
+        setTimeout(typeSlogan, 55);
+      }
+    }
+
+
+    typeHero();
+    typeSlogan();
+
+  </script>
 
 </body>
 </html>
